@@ -23,6 +23,12 @@
         gap: 10px;
 
         button {
+
+          &.buttons_selected {
+            background-color: $c-primary;
+            color: white;
+          }
+          
             display: flex;
             padding: 10px 15px;
             border: 1px solid $c-primary;
